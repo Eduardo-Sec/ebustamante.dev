@@ -1,4 +1,4 @@
 django==6.0.*
 mistune==3.*
-python-slugify==9.*
+python-slugify==10.*
 gunicorn==26.*
